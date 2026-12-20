@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-20T18:10:24.725894+00:00",
   "title": "Design System: W.O Network",
   "extensions": {
     "colorMeta": {
@@ -9,201 +9,247 @@
         "displayName": "Signal Yellow",
         "canonical": "#ffc929",
         "tonalRamp": [
-          "#422006",
-          "#713f12",
-          "#854d0e",
-          "#a16207",
-          "#ca8a04",
+          "#3d2e00",
+          "#664d00",
+          "#996f00",
+          "#cc9c00",
+          "#e6b000",
           "#ffc929",
-          "#fde047",
-          "#fef9c3"
+          "#ffdb73",
+          "#fff3cc"
         ]
       },
-      "action-yellow": {
+      "signal-deep": {
         "role": "primary",
-        "displayName": "Action Yellow",
-        "canonical": "#eab308",
-        "tonalRamp": [
-          "#422006",
-          "#713f12",
-          "#854d0e",
-          "#a16207",
-          "#ca8a04",
-          "#eab308",
-          "#fde047",
-          "#fef9c3"
-        ]
+        "displayName": "Signal Deep",
+        "canonical": "#e6b000"
       },
-      "action-yellow-deep": {
+      "signal-pressed": {
         "role": "primary",
-        "displayName": "Action Yellow Deep",
-        "canonical": "#ca8a04",
-        "tonalRamp": [
-          "#422006",
-          "#713f12",
-          "#854d0e",
-          "#a16207",
-          "#ca8a04",
-          "#eab308",
-          "#fde047",
-          "#fef9c3"
-        ]
+        "displayName": "Signal Pressed",
+        "canonical": "#cc9c00"
       },
-      "icon-yellow-deep": {
+      "logo-amber": {
         "role": "primary",
-        "displayName": "Action Yellow Deep (icon)",
-        "canonical": "#ca8a04",
-        "tonalRamp": [
-          "#422006",
-          "#713f12",
-          "#854d0e",
-          "#a16207",
-          "#ca8a04",
-          "#eab308",
-          "#fde047",
-          "#fef9c3"
-        ]
+        "displayName": "Logo Amber",
+        "canonical": "#f3aa2d"
       },
-      "card-wash": {
-        "role": "primary",
-        "displayName": "Card Wash",
-        "canonical": "#fef9c3",
-        "tonalRamp": [
-          "#422006",
-          "#713f12",
-          "#854d0e",
-          "#a16207",
-          "#ca8a04",
-          "#eab308",
-          "#fde047",
-          "#fef9c3"
-        ]
-      },
-      "paper": {
+      "graphite": {
         "role": "neutral",
-        "displayName": "Paper",
-        "canonical": "#ffffff",
+        "displayName": "Graphite",
+        "canonical": "#15181b",
         "tonalRamp": [
-          "#111827",
-          "#1f2937",
-          "#374151",
-          "#4b5563",
-          "#6b7280",
-          "#d1d5db",
-          "#f9fafb",
-          "#ffffff"
+          "#15181b",
+          "#2a2e33",
+          "#3a4148",
+          "#5b6269",
+          "#9aa2ab",
+          "#c5c9cd",
+          "#dcdfe2",
+          "#f1f2f3"
         ]
       },
-      "mist": {
+      "wall": {
         "role": "neutral",
-        "displayName": "Mist",
-        "canonical": "#f9fafb",
-        "tonalRamp": [
-          "#111827",
-          "#1f2937",
-          "#374151",
-          "#4b5563",
-          "#6b7280",
-          "#d1d5db",
-          "#e5e7eb",
-          "#f9fafb"
-        ]
+        "displayName": "Concrete Wall",
+        "canonical": "#dcdfe2",
+        "dark": "#111315"
       },
-      "ink": {
+      "tag": {
         "role": "neutral",
-        "displayName": "Ink",
-        "canonical": "#1f2937",
-        "tonalRamp": [
-          "#111827",
-          "#1f2937",
-          "#374151",
-          "#4b5563",
-          "#6b7280",
-          "#d1d5db",
-          "#e5e7eb",
-          "#f9fafb"
-        ]
+        "displayName": "Aluminium",
+        "canonical": "#c5c9cd",
+        "dark": "#33383e"
       },
-      "body-gray": {
+      "tag-hi": {
         "role": "neutral",
-        "displayName": "Body Gray",
-        "canonical": "#374151",
-        "tonalRamp": [
-          "#111827",
-          "#1f2937",
-          "#374151",
-          "#4b5563",
-          "#6b7280",
-          "#d1d5db",
-          "#e5e7eb",
-          "#f9fafb"
-        ]
+        "displayName": "Aluminium Sheen",
+        "canonical": "#e4e6e8",
+        "dark": "#444a51"
       },
-      "muted-gray": {
+      "tag-deep": {
         "role": "neutral",
-        "displayName": "Muted Gray",
-        "canonical": "#4b5563",
-        "tonalRamp": [
-          "#111827",
-          "#1f2937",
-          "#374151",
-          "#4b5563",
-          "#6b7280",
-          "#d1d5db",
-          "#e5e7eb",
-          "#f9fafb"
-        ]
+        "displayName": "Aluminium Deep",
+        "canonical": "#b3b8bd",
+        "dark": "#2a2e33"
+      },
+      "etch": {
+        "role": "neutral",
+        "displayName": "Etch",
+        "canonical": "#1b1f23",
+        "dark": "#e8eaec"
+      },
+      "etch-soft": {
+        "role": "neutral",
+        "displayName": "Etch Soft",
+        "canonical": "#3a4148",
+        "dark": "#aab1b9"
+      },
+      "on-wall": {
+        "role": "neutral",
+        "displayName": "On Wall",
+        "canonical": "#15181b",
+        "dark": "#e8eaec"
+      },
+      "on-wall-soft": {
+        "role": "neutral",
+        "displayName": "On Wall Soft",
+        "canonical": "#3d444c",
+        "dark": "#9aa2ab"
+      },
+      "hole": {
+        "role": "neutral",
+        "displayName": "Hole Bore",
+        "canonical": "#5b6269",
+        "dark": "#0a0b0c"
+      },
+      "graphite-text": {
+        "role": "neutral",
+        "displayName": "Graphite Body Text",
+        "canonical": "#c9ced3"
+      },
+      "graphite-muted": {
+        "role": "neutral",
+        "displayName": "Graphite Caption",
+        "canonical": "#9aa2ab"
+      },
+      "field-white": {
+        "role": "neutral",
+        "displayName": "Field White",
+        "canonical": "#ffffff"
+      },
+      "field-dark": {
+        "role": "neutral",
+        "displayName": "Field Dark",
+        "canonical": "#1f2327"
+      },
+      "error": {
+        "role": "error",
+        "displayName": "Error",
+        "canonical": "#8a1c12",
+        "dark": "#ffb4a8"
+      },
+      "wall-dark": {
+        "role": "neutral",
+        "displayName": "Concrete Wall (dark)",
+        "canonical": "#111315"
+      },
+      "tag-dark": {
+        "role": "neutral",
+        "displayName": "Aluminium (dark)",
+        "canonical": "#33383e"
+      },
+      "tag-hi-dark": {
+        "role": "neutral",
+        "displayName": "Aluminium Sheen (dark)",
+        "canonical": "#444a51"
+      },
+      "tag-deep-dark": {
+        "role": "neutral",
+        "displayName": "Aluminium Deep (dark)",
+        "canonical": "#2a2e33"
+      },
+      "etch-dark": {
+        "role": "neutral",
+        "displayName": "Etch (dark)",
+        "canonical": "#e8eaec"
+      },
+      "etch-soft-dark": {
+        "role": "neutral",
+        "displayName": "Etch Soft (dark)",
+        "canonical": "#aab1b9"
+      },
+      "on-wall-soft-dark": {
+        "role": "neutral",
+        "displayName": "On Wall Soft (dark)",
+        "canonical": "#9aa2ab"
+      },
+      "hole-dark": {
+        "role": "neutral",
+        "displayName": "Hole Bore (dark)",
+        "canonical": "#0a0b0c"
+      },
+      "error-dark": {
+        "role": "error",
+        "displayName": "Error (dark)",
+        "canonical": "#ffb4a8"
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Hero headline only, Ink, key phrase on Signal Yellow highlight."
+        "purpose": "Hero line only."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section titles, Ink with Signal Yellow rule; 30px mobile, 48px from 640px."
+        "purpose": "Section h2s; 3rem below 640px."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Service card titles, Ink."
+        "purpose": "Service plate h3s."
       },
-      "body": {
-        "displayName": "Body",
-        "purpose": "Paragraphs, Body Gray; 18px mobile, 20px from 640px."
+      "action": {
+        "displayName": "Action",
+        "purpose": "Buttons and display links."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Form field labels."
+        "purpose": "Field labels, form labels, footer column labels."
+      },
+      "serial": {
+        "displayName": "Serial",
+        "purpose": "Serial number in inlay and under barcode."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lead and section prose."
+      },
+      "value": {
+        "displayName": "Value",
+        "purpose": "Spec-row values and list items."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Logo lockup only; stand-in for the vector wordmark."
       }
     },
     "shadows": [
       {
-        "name": "card-rest",
-        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
-        "purpose": "Large service cards and fixed header."
+        "name": "plate",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.35), inset 0 -1px 0 rgb(0 0 0 / 0.18), 0 1px 2px rgb(0 0 0 / 0.18), 0 14px 28px -18px rgb(0 0 0 / 0.55)",
+        "purpose": "Every .tag plate."
       },
       {
-        "name": "card-compact-rest",
-        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
-        "purpose": "Small service cards."
+        "name": "inlay",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.5), inset 0 -1px 0 rgb(0 0 0 / 0.25), 0 0 0 1px rgb(0 0 0 / 0.2)",
+        "purpose": "Yellow stamped inlay."
       },
       {
-        "name": "card-hover",
-        "value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
-        "purpose": "Hover lift on large cards."
+        "name": "etch-light",
+        "value": "0 1px 0 rgb(255 255 255 / 0.45), 0 -1px 0 rgb(0 0 0 / 0.25)",
+        "purpose": "text-shadow on h1-h3 inside plates, light theme."
+      },
+      {
+        "name": "etch-dark",
+        "value": "0 -1px 0 rgb(0 0 0 / 0.6), 0 1px 0 rgb(255 255 255 / 0.08)",
+        "purpose": "text-shadow on h1-h3 inside plates, dark theme."
+      },
+      {
+        "name": "focus-ring-input",
+        "value": "0 0 0 3px #ffc929",
+        "purpose": "Input focus ring."
       }
     ],
     "motion": [
       {
-        "name": "hover-standard",
-        "value": "300ms cubic-bezier(0.4, 0, 0.2, 1)",
-        "purpose": "Colour and shadow hover transitions (Tailwind transition duration-300)."
+        "name": "scan",
+        "value": "scan 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.5s 1 both",
+        "purpose": "Single scanner pass over the hero barcode; disabled under prefers-reduced-motion."
       },
       {
-        "name": "carousel-slide",
-        "value": "0.3s ease",
-        "purpose": "Certification carousel opacity and scale."
+        "name": "color-fast",
+        "value": "150ms",
+        "purpose": "Button fill transition."
       }
     ],
     "breakpoints": [
@@ -218,102 +264,128 @@
       {
         "name": "lg",
         "value": "1024px"
-      },
-      {
-        "name": "xl",
-        "value": "1280px"
-      },
-      {
-        "name": "2xl",
-        "value": "1536px"
       }
-    ]
+    ],
+    "brushedMetal": {
+      "gradient": "linear-gradient(100deg, var(--tag) 0%, var(--tag-hi) 45%, var(--tag) 100%)",
+      "noise": "SVG feTurbulence fractalNoise baseFrequency 0.012 0.8, 240x600 tile, soft-light blend",
+      "source": "src/app/globals.css .tag"
+    }
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Signal Button",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Main call to action (Fale Conosco).",
-      "html": "<a href=\"#contato\" class=\"ds-btn-primary\">Fale Conosco</a>",
-      "css": ".ds-btn-primary { display: inline-block; background: #ffc929; color: #1f2937; padding: 12px 24px; border-radius: 8px; font: 600 16px/1.5 Geist, sans-serif; text-decoration: none; transition: background-color 300ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-primary:hover { background: #eab308; } .ds-btn-primary:focus-visible { outline: 2px solid #1f2937; outline-offset: 2px; } .ds-btn-primary:active { background: #ca8a04; } .ds-btn-primary:disabled { opacity: .6; cursor: not-allowed; }"
+      "refersTo": "button-signal",
+      "description": "The stamped primary action; one per block.",
+      "html": "<button class=\"ds-btn-signal\">Solicitar atendimento</button>",
+      "css": ":host{--wall:#dcdfe2;--tag:#c5c9cd;--tag-hi:#e4e6e8;--etch:#1b1f23;--etch-soft:#3a4148;--rule:#1b1f23;--hole:#5b6269;font-family:Barlow,sans-serif;}.ds-btn-signal{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:8px;background:#ffc929;color:#15181b;padding:16px 28px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:1.25rem;font-weight:700;letter-spacing:.08em;cursor:pointer;transition:background-color 150ms;}.ds-btn-signal:hover{background:#e6b000;}.ds-btn-signal:active{background:#cc9c00;}.ds-btn-signal:focus-visible{outline:3px solid #1b1f23;outline-offset:3px;}.ds-btn-signal:disabled{opacity:.6;cursor:not-allowed;}"
     },
     {
-      "name": "Nav Link",
-      "kind": "nav",
-      "refersTo": "nav-link",
-      "description": "Header anchor link.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#trabalhos\">Soluções</a><a class=\"ds-nav-link\" href=\"#sobre\">Sobre Nós</a><a class=\"ds-nav-link\" href=\"#contato\">Contato</a></nav>",
-      "css": ".ds-nav { display: flex; gap: 32px; padding: 16px; background: rgb(255 255 255 / 0.95); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: Geist, sans-serif; } .ds-nav-link { color: #1f2937; font-weight: 700; text-decoration: none; text-underline-offset: 8px; text-decoration-thickness: 2px; text-decoration-color: #ffc929; } .ds-nav-link:hover, .ds-nav-link:focus-visible { text-decoration-line: underline; outline: none; } .ds-nav-link:active { text-decoration-color: #ca8a04; }"
+      "name": "Etched Link",
+      "kind": "custom",
+      "description": "Inline or display link with a Signal Yellow underline.",
+      "html": "<a class=\"ds-link\" href=\"#\">contato@wonetwork.com.br</a>",
+      "css": ":host{--wall:#dcdfe2;--tag:#c5c9cd;--tag-hi:#e4e6e8;--etch:#1b1f23;--etch-soft:#3a4148;--rule:#1b1f23;--hole:#5b6269;font-family:Barlow,sans-serif;}.ds-link{color:var(--etch);font-size:1.125rem;font-weight:500;text-decoration:underline;text-decoration-color:#ffc929;text-decoration-thickness:2px;text-underline-offset:4px;}.ds-link:hover{text-decoration-thickness:3px;}.ds-link:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px;}.ds-link:active{color:#15181b;}"
     },
     {
-      "name": "Service Card",
+      "name": "Asset Tag Plate",
       "kind": "card",
-      "refersTo": "card-service",
-      "description": "Service with outline icon, title and description.",
-      "html": "<div class=\"ds-card\"><svg class=\"ds-card-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25\"/></svg><h3 class=\"ds-card-title\">Infraestrutura</h3><p class=\"ds-card-body\">Cabos, conectores, switches, roteadores e muito mais.</p></div>",
-      "css": ".ds-card { display: flex; flex-direction: column; align-items: center; text-align: center; background: #ffffff; padding: 32px; border-radius: 12px; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: Geist, sans-serif; transition: box-shadow 300ms cubic-bezier(0.4,0,0.2,1); } .ds-card:hover { box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); } .ds-card-icon { width: 48px; height: 48px; color: #eab308; margin-bottom: 16px; } .ds-card-title { margin: 0; font-size: 20px; font-weight: 600; color: #1f2937; } .ds-card-body { margin: 12px 0 0; color: #4b5563; font-size: 16px; line-height: 1.5; }"
+      "refersTo": "tag-plate",
+      "description": "Brushed aluminium plate with four drilled holes; the main container.",
+      "html": "<div class=\"ds-tag\"><h3 class=\"ds-title\">Fibra óptica</h3><p class=\"ds-body\">Conectividade de alta performance para a sua rede.</p></div>",
+      "css": ":host{--wall:#dcdfe2;--tag:#c5c9cd;--tag-hi:#e4e6e8;--etch:#1b1f23;--etch-soft:#3a4148;--rule:#1b1f23;--hole:#5b6269;font-family:Barlow,sans-serif;}.ds-tag{position:relative;color:var(--etch);border-radius:14px;background:linear-gradient(100deg, var(--tag) 0%, var(--tag-hi) 45%, var(--tag) 100%);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(0 0 0/.18),0 1px 2px rgb(0 0 0/.18),0 14px 28px -18px rgb(0 0 0/.55);}.ds-tag::before{content:'';position:absolute;inset:18px;pointer-events:none;background:var(--d) top left/16px 16px no-repeat,var(--d) top right/16px 16px no-repeat,var(--d) bottom left/16px 16px no-repeat,var(--d) bottom right/16px 16px no-repeat;--d:radial-gradient(circle 8px at 8px 8px,var(--hole) 0 5.5px,rgb(0 0 0/.4) 5.5px 6.5px,rgb(255 255 255/.45) 6.5px 7.5px,transparent 8px);}.ds-tag{padding:40px 36px;max-width:420px;}.ds-title{margin:0;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:1.875rem;font-weight:700;line-height:.95;text-shadow:0 1px 0 rgb(255 255 255/.45),0 -1px 0 rgb(0 0 0/.25);}.ds-body{margin:16px 0 0;color:var(--etch-soft);line-height:1.625;}"
     },
     {
-      "name": "Featured Service Card",
-      "kind": "card",
-      "refersTo": "card-service-featured",
-      "description": "Lead service (Suporte Técnico) on Card Wash.",
-      "html": "<div class=\"ds-card-featured\"><svg class=\"ds-card-featured-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 0 1 1.037-.443 48.282 48.282 0 0 0 5.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z\"/></svg><h3 class=\"ds-card-featured-title\">Suporte Técnico</h3><p class=\"ds-card-featured-body\">Field Service: atuamos diretamente na sua empresa.</p></div>",
-      "css": ".ds-card-featured { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fef9c3; padding: 32px; border-radius: 12px; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: Geist, sans-serif; transition: box-shadow 300ms cubic-bezier(0.4,0,0.2,1); } .ds-card-featured:hover { box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); } .ds-card-featured-icon { width: 56px; height: 56px; color: #ca8a04; margin-bottom: 16px; } .ds-card-featured-title { margin: 0; font-size: 24px; font-weight: 600; color: #1f2937; } .ds-card-featured-body { margin: 16px 0 0; color: #374151; font-size: 18px; line-height: 1.6; }"
+      "name": "Spec Row",
+      "kind": "custom",
+      "description": "Field labels over values, divided by 2px rules.",
+      "html": "<dl class=\"ds-spec\"><div><dt class=\"ds-field-label\">Fundação</dt><dd>3 de agosto de 2000</dd></div><div><dt class=\"ds-field-label\">Atendimento</dt><dd>No local · Field Service</dd></div></dl>",
+      "css": ":host{--wall:#dcdfe2;--tag:#c5c9cd;--tag-hi:#e4e6e8;--etch:#1b1f23;--etch-soft:#3a4148;--rule:#1b1f23;--hole:#5b6269;font-family:Barlow,sans-serif;}.ds-field-label{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:.875rem;font-weight:600;letter-spacing:.18em;color:var(--etch-soft);}.ds-spec{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:2px solid var(--rule);border-bottom:2px solid var(--rule);color:var(--etch);}.ds-spec>div{padding:16px 16px 16px 0;}.ds-spec>div+div{border-left:2px solid var(--rule);padding-left:16px;}.ds-spec dt{margin:0;}.ds-spec dd{margin:4px 0 0;font-size:1.125rem;font-weight:500;}"
+    },
+    {
+      "name": "Stamped Inlay",
+      "kind": "chip",
+      "refersTo": "inlay",
+      "description": "Yellow anodized field holding the serial.",
+      "html": "<span class=\"ds-inlay\">Nº WO-2000-08-03</span>",
+      "css": ".ds-inlay{display:inline-block;background:#ffc929;color:#15181b;padding:4px 12px;font-family:'Barlow Condensed',sans-serif;font-size:1.25rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;box-shadow:inset 0 1px 0 rgb(255 255 255/.5),inset 0 -1px 0 rgb(0 0 0/.25),0 0 0 1px rgb(0 0 0/.2);}"
     },
     {
       "name": "Text Input",
       "kind": "input",
       "refersTo": "input",
-      "description": "Contact form field with label above.",
-      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Nome</span><input class=\"ds-input\" type=\"text\" placeholder=\"Seu nome\"></label>",
-      "css": ".ds-field { display: block; font-family: Geist, sans-serif; } .ds-label { display: block; font-size: 14px; font-weight: 500; color: #374151; } .ds-input { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; border: 1px solid #d1d5db; border-radius: 8px; color: #374151; font-size: 16px; background: #ffffff; } .ds-input:hover { border-color: #d1d5db; } .ds-input:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffc929; border-color: #1f2937; } .ds-input::placeholder { color: #6b7280; } .ds-input:active { border-color: #9ca3af; }"
+      "description": "Form field with a field-label and a Signal Yellow focus ring.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-n\">Nome</label><input id=\"ds-n\" class=\"ds-input\" placeholder=\"Seu nome\">",
+      "css": ":host{--wall:#dcdfe2;--tag:#c5c9cd;--tag-hi:#e4e6e8;--etch:#1b1f23;--etch-soft:#3a4148;--rule:#1b1f23;--hole:#5b6269;font-family:Barlow,sans-serif;}.ds-field-label{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:.875rem;font-weight:600;letter-spacing:.18em;color:var(--etch-soft);}.ds-field-label{display:block;color:var(--etch);}.ds-input{display:block;width:100%;box-sizing:border-box;margin-top:8px;border:2px solid #15181b;border-radius:6px;background:#fff;color:#15181b;padding:12px 14px;font:inherit;font-size:1rem;}.ds-input::placeholder{color:#5f666d;}.ds-input:hover{border-color:#3a4148;}.ds-input:focus,.ds-input:focus-visible{outline:none;box-shadow:0 0 0 3px #ffc929;}"
     },
     {
-      "name": "Section Headline",
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "Fixed wall-colored header with display-type links and the compact Signal Button.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Serviços</a><a href=\"#\">Desde 2000</a><a href=\"#\">Certificações</a><a class=\"ds-btn-signal ds-sm\" href=\"#\">Solicitar atendimento</a></nav>",
+      "css": ":host{--wall:#dcdfe2;--tag:#c5c9cd;--tag-hi:#e4e6e8;--etch:#1b1f23;--etch-soft:#3a4148;--rule:#1b1f23;--hole:#5b6269;font-family:Barlow,sans-serif;}.ds-btn-signal{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:8px;background:#ffc929;color:#15181b;padding:16px 28px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:1.25rem;font-weight:700;letter-spacing:.08em;cursor:pointer;transition:background-color 150ms;}.ds-btn-signal:hover{background:#e6b000;}.ds-btn-signal:active{background:#cc9c00;}.ds-btn-signal:focus-visible{outline:3px solid #1b1f23;outline-offset:3px;}.ds-btn-signal:disabled{opacity:.6;cursor:not-allowed;}.ds-nav{display:flex;align-items:center;gap:32px;height:72px;padding:0 32px;background:rgb(220 223 226/.95);border-bottom:1px solid rgb(0 0 0/.1);}.ds-nav a:not(.ds-btn-signal){font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:1.125rem;font-weight:600;letter-spacing:.08em;color:#15181b;text-decoration:none;text-decoration-color:#ffc929;text-decoration-thickness:3px;text-underline-offset:10px;}.ds-nav a:not(.ds-btn-signal):hover,.ds-nav a:not(.ds-btn-signal):focus-visible{text-decoration-line:underline;outline:none;}.ds-nav a:not(.ds-btn-signal):active{color:#3d444c;}.ds-sm{padding:10px 20px;font-size:1.125rem;text-decoration:none;}"
+    },
+    {
+      "name": "Graphite Band",
       "kind": "custom",
-      "description": "Ink section title with Signal Yellow rule and gray intro.",
-      "html": "<div class=\"ds-section\"><h2 class=\"ds-headline\">Nossas Soluções</h2><p class=\"ds-intro\">Portfólio de soluções para conectividade, eficiência e segurança.</p></div>",
-      "css": ".ds-section { text-align: center; padding: 48px 16px; background: #ffffff; font-family: Geist, sans-serif; } .ds-headline { margin: 0 0 32px; font-size: 48px; font-weight: 700; line-height: 1; color: #1f2937; } .ds-headline::after { content: ''; display: block; width: 64px; height: 4px; background: #ffc929; margin: 16px auto 0; } .ds-intro { max-width: 672px; margin: 0 auto; font-size: 20px; line-height: 1.625; color: #374151; }"
+      "refersTo": "graphite-band",
+      "description": "Full-bleed graphite section; the only place yellow is text.",
+      "html": "<section class=\"ds-band\"><h2>Nascemos para simplificar a gestão de TI.</h2><p>Em serviço desde 3 de agosto de 2000.</p></section>",
+      "css": ".ds-band{background:#15181b;color:#e8eaec;padding:64px 32px;font-family:Barlow,sans-serif;}.ds-band h2{margin:0;font-family:'Barlow Condensed',sans-serif;font-size:3rem;font-weight:800;line-height:.9;text-transform:uppercase;}.ds-band h2 span{color:#ffc929;}.ds-band p{color:#c9ced3;font-size:1.125rem;line-height:1.625;}"
     }
   ],
   "narrative": {
-    "northStar": "The Field Technician",
-    "overview": "W.O Network should look like the technician who shows up on site: high-visibility yellow over clean white, plain words, and every tool named exactly. The site is a single bright page of white and near-white sections. One signal colour marks what matters: headlines and the path to contact. Nothing here should feel like a startup pitch. It should read as an established crew that knows its cabinets, cables and firewalls.\n\nThe incumbent build gets the basics right: white ground, Ink headings marked in yellow, outline icons, and service copy that names real technologies (Fortigate, VMware, Hyper-V, SAP S/4HANA, Active Directory). Earlier drift (a blue submit button, an unloaded font, bouncing decorative circles, cards that grew on hover, yellow text on white) has been removed; the Don'ts below keep it from returning.",
+    "northStar": "Plaqueta de patrimônio",
+    "overview": "The site is the etched aluminium asset tag riveted onto every machine W.O Network keeps running, scaled up to page size and stamped \"Em serviço desde 2000\". Every major surface is a brushed anodized plate with four drilled corner holes, hung on a wall: pale concrete in light mode, a graphite rack wall in dark mode. Type is etched into the metal, not printed on it. Content is laid out as a tag's spec rows: tiny tracked field labels over ruled values, a serial number, a barcode.\n\nThe world argues for longevity and physical presence, not software. It rejects the blue-and-white IT-vendor template with a stock photo on the right, and anything that reads startup or SaaS: gradients beyond the metal grain, glow, icon tiles, hype words, photos of people at laptops. Signal Yellow is rationed to two jobs, the stamped field and the action, so it stays loud.",
     "keyCharacteristics": [
-      "White and near-white sections stacked on one anchor-navigated page.",
-      "Ink headlines marked with Signal Yellow; yellow lives in fills, rules and icons, never as text on white.",
-      "Gray body copy at generous size (18–20px) and relaxed leading.",
-      "Outline icons (Heroicons 24 outline) in yellow above service titles.",
-      "Rounded cards with soft drop shadows for services.",
-      "Certification badges shown as real artefacts, not illustrations."
+      "Brushed aluminium plates (`.tag`) with four drilled holes (`.tag-holes`) as the main container.",
+      "Black condensed uppercase type, etched with a one-pixel light/dark text-shadow on plates.",
+      "Ruled spec rows: 2px rules, tracked field labels, medium-weight values.",
+      "Signal Yellow only as stamped inlay, primary button, link underline, and highlight on graphite.",
+      "One graphite band (História) and a graphite footer break the wall rhythm.",
+      "Single signature motion: one scanner pass over the hero barcode."
     ],
     "rules": [
       {
-        "name": "The One Signal Rule",
-        "body": "Yellow is the only accent. Any action, link or highlight uses the yellow family; no blue, green or second brand colour.",
+        "name": "The Two Jobs Rule",
+        "body": "Signal Yellow does exactly two jobs: the stamped field and the action. If yellow appears on something that is neither a stamp, a button, a link underline, nor the logo, it is wrong.",
         "section": "colors"
       },
       {
-        "name": "The Contrast Debt Rule",
-        "body": "Signal Yellow (#ffc929) and Action Yellow (#eab308) on white fail WCAG AA for text on white (1.5:1 and 1.9:1); even Action Yellow Deep (#ca8a04) reaches only 2.9:1, and white text on these fills fails the same way. They fail even the 3:1 large-text minimum. Use yellow for fills, rules, icons and highlights behind Ink text; never set yellow text on white.",
+        "name": "The No Yellow Text Rule",
+        "body": "Yellow is never text: on metal or the wall it fails contrast, and on graphite a yellow keyword reads as a SaaS highlight. Yellow stays in fills (stamp, inlay, actions) and in underline and focus marks.",
         "section": "colors"
+      },
+      {
+        "name": "The Grain Is the Only Gradient Rule",
+        "body": "The brushed-metal gradient and noise on `.tag` is the only gradient in the system. No decorative gradients, glows, or tinted washes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hung Plate Rule",
+        "body": "Only `.tag` plates cast a shadow. Wall-level content (section intros, certifications, graphite band) stays flat.",
+        "section": "elevation"
       }
     ],
     "dos": [
-      "Do set headlines in Ink and mark them with Signal Yellow (rule, highlight); use Signal Yellow fills with Ink text for every action.",
-      "Do name real technologies and services in copy; the Field Technician speaks precisely.",
-      "Do keep sections on Paper (#ffffff) or Mist (#f9fafb), with 48px vertical padding.",
-      "Do use Heroicons outline at 48px in yellow for service markers.",
-      "Do show real certification badges and the real logo (`public/images/wo.png`)."
+      "**Do** put every primary content block on a `.tag` plate with four holes (14px radius, Plate shadow).",
+      "**Do** set headings in Barlow Condensed uppercase, 800 for display and headlines, with line-height 0.88 to 0.95.",
+      "**Do** express facts as spec rows: field label (0.875rem, 600, 0.18em tracking) over a Value, divided by 2px rules.",
+      "**Do** use Signal Yellow (#ffc929) for the Signal Button, the stamped inlay, link underlines, and the logo, with Graphite (#15181b) text on it.",
+      "**Do** keep yellow to fills (stamp, inlay, actions) and focus/underline marks; never highlight a word in yellow.",
+      "**Do** define both light and dark values for every wall and plate token, and check both themes.",
+      "**Do** disable the scan line and smooth scrolling under `prefers-reduced-motion`."
     ],
     "donts": [
-      "Don't use blue (or any second accent) for buttons.",
-      "Don't add bouncing or pulsing decorative circles (`animate-bounce`/`animate-pulse` blobs).",
-      "Don't scale cards on hover (`hover:scale-105`); lift with shadow only.",
-      "Don't declare a font you do not load; Geist via `--font-geist-sans` is the only family.",
-      "Don't set text in Signal Yellow or Action Yellow on white at any size; it fails contrast, headlines included."
+      "**Don't** set Signal Yellow text on aluminium or the concrete wall.",
+      "**Don't** add gradients, glows, or tinted washes beyond the brushed-metal grain.",
+      "**Don't** add icon tiles, stock photos, or 3D renders; the only images are real certification badges.",
+      "**Don't** lift, scale, or bounce plates on hover; plates are bolted down.",
+      "**Don't** introduce blue or other accent hues; the palette is metal, graphite, and one yellow.",
+      "**Don't** use hype words or SaaS-style copy; state facts that are true.",
+      "**Don't** nest plates inside plates."
     ]
   }
 }

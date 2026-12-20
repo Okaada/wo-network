@@ -1,29 +1,20 @@
 'use client';
 import { useTheme } from 'next-themes';
-import { useState, useEffect } from 'react';
 import { SunIcon, MoonIcon } from '@heroicons/react/24/outline';
 
+// Icon follows the `.dark` class next-themes sets before paint, so the button renders without waiting for hydration.
 export default function ThemeToggle() {
-  const [mounted, setMounted] = useState(false);
   const { resolvedTheme, setTheme } = useTheme();
-
-  useEffect(() => setMounted(true), []);
-
-  if (!mounted) {
-    return <div className="w-9 h-9" />;
-  }
 
   return (
     <button
+      type="button"
       onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
-      className="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors"
-      aria-label={resolvedTheme === 'dark' ? 'Mudar para tema claro' : 'Mudar para tema escuro'}
+      className="rounded-md p-2 text-on-wall transition-colors hover:bg-black/10 dark:hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-signal"
+      aria-label="Alternar tema claro ou escuro"
     >
-      {resolvedTheme === 'dark' ? (
-        <SunIcon className="h-5 w-5 text-yellow-400" />
-      ) : (
-        <MoonIcon className="h-5 w-5 text-slate-600" />
-      )}
+      <MoonIcon className="h-5 w-5 text-on-wall dark:hidden" aria-hidden="true" />
+      <SunIcon className="hidden h-5 w-5 text-signal dark:block" aria-hidden="true" />
     </button>
   );
 }

@@ -1,45 +1,69 @@
-'use client';
-import React from 'react';
+import Barcode from './Barcode';
+
+const FOUNDED = new Date(2000, 7, 3);
+
+const yearsInService = () => {
+  const now = new Date();
+  const anniversaryPassed =
+    now.getMonth() > FOUNDED.getMonth() ||
+    (now.getMonth() === FOUNDED.getMonth() && now.getDate() >= FOUNDED.getDate());
+  return now.getFullYear() - FOUNDED.getFullYear() - (anniversaryPassed ? 0 : 1);
+};
 
 const HeroSection = () => {
+  const years = yearsInService();
+
   return (
-    <div className="relative bg-surface min-h-screen overflow-hidden">
-      <div className="absolute inset-0 z-0 pointer-events-none">
-        <div className="absolute top-0 left-0 w-1/2 h-full bg-gradient-to-br from-brand/5 to-transparent"></div>
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-brand/5 rounded-full blur-3xl"></div>
-      </div>
+    <section id="topo" aria-labelledby="hero-title" className="px-4 pb-10 pt-[96px] sm:px-8 sm:pb-16 sm:pt-[104px]">
+      <div className="tag tag-holes mx-auto flex max-w-[1320px] flex-col px-7 py-10 sm:px-14 sm:py-14 lg:px-20 lg:py-16">
+        <div className="flex justify-end font-display text-base font-bold uppercase tracking-[0.2em] sm:text-xl">
+          <span className="inlay">Nº WO-2000-08-03</span>
+        </div>
 
-      <div className="container relative z-10 mx-auto flex flex-col md:flex-row items-center justify-between px-6 sm:px-8 pt-28 pb-16 md:pt-32 md:pb-20">
-        <section id="apresentacao" className="w-full md:w-1/2 text-left space-y-8">
-          <div className="inline-block px-4 py-1.5 bg-brand/10 text-brand-ink text-sm font-medium rounded-full">
-            Tecnologia &amp; Infraestrutura
-          </div>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-text-primary">
-            Oferecemos o suporte que você precisa para{' '}
-            <span className="text-brand-ink">se destacar</span>
-          </h1>
-          <p className="text-lg text-text-secondary leading-relaxed max-w-xl">
-            Impulsione sua empresa com soluções inovadoras de infraestrutura e suporte especializado. Garantimos máxima eficiência e segurança para o crescimento estratégico do seu negócio.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 pt-2">
-            <a href="#contato" className="inline-flex items-center justify-center bg-brand text-gray-900 font-semibold py-3.5 px-8 rounded-lg hover:bg-brand-dark transition duration-300">
-              Fale Conosco
-            </a>
-            <a href="#trabalhos" className="inline-flex items-center justify-center border-2 border-brand text-brand-ink font-semibold py-3.5 px-8 rounded-lg hover:bg-brand/10 transition duration-300">
-              Nossas Soluções
-            </a>
-          </div>
-        </section>
+        <h1 id="hero-title" className="mt-8 font-display text-[clamp(3.5rem,10vw,8rem)] font-extrabold uppercase leading-[0.88] tracking-[-0.01em] sm:mt-10">
+          Em serviço
+          <br />
+          desde 2000.
+        </h1>
 
-        <div className="hidden md:flex w-full md:w-1/2 pl-0 md:pl-12 justify-center">
-          <img
-            src="/images/herosection.png"
-            alt="Imagem de suporte"
-            className="w-full max-w-lg h-auto object-contain"
-          />
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-etch-soft sm:text-xl">
+          Suporte técnico e infraestrutura de TI dentro da sua empresa: técnicos em campo,
+          profissionais alocados, redes, fibra óptica e projetos.
+        </p>
+
+        <dl className="order-last mt-10 grid grid-cols-1 border-t-2 border-rule sm:order-none sm:grid-cols-2 lg:grid-cols-4 lg:border-b-2">
+          {[
+            { k: 'Fundação', v: `3 de agosto de 2000 · ${years} anos` },
+            { k: 'Atendimento', v: 'No local · Field Service' },
+            { k: 'Especialidades', v: 'Redes · Fibra · Servidores' },
+            { k: 'Contato', v: 'contato@wonetwork.com.br', href: 'mailto:contato@wonetwork.com.br' },
+          ].map((c, i) => (
+            <div
+              key={c.k}
+              className={`border-b-2 border-rule py-4 pr-4 lg:border-b-0 ${['', 'sm:border-l-2 sm:pl-4', 'lg:border-l-2 lg:pl-4', 'sm:border-l-2 sm:pl-4'][i]}`}
+            >
+              <dt className="field-label">{c.k}</dt>
+              <dd className="mt-1 text-lg font-medium">
+                {'href' in c ? <a href={c.href} className="link-etch">{c.v}</a> : c.v}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <div className="mt-10 flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <a href="#contato" className="btn-signal">Solicitar atendimento</a>
+            <a href="#servicos" className="link-etch font-display text-xl font-semibold uppercase tracking-[0.08em]">
+              Ver serviços
+            </a>
+          </div>
+          <div className="relative w-[260px] overflow-hidden sm:w-[300px]" style={{ ['--scan-w' as string]: '300px' }}>
+            <Barcode value="WO-2000-08-03" className="h-14 w-full text-etch" />
+            <span className="scan-line pointer-events-none absolute inset-y-[-4px] left-0 w-[3px] bg-signal shadow-[0_0_0_1px_rgb(0_0_0/0.15)]" aria-hidden="true" />
+            <p className="mt-1 text-right font-display text-sm font-semibold tracking-[0.3em]">WO-2000-08-03</p>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

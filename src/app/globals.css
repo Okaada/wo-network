@@ -2,77 +2,119 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Light: brushed aluminium tags on a pale concrete wall. Dark: the same tags on a graphite rack wall. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --surface: #ffffff;
-  --surface-alt: #f9fafb;
-  --text-primary: #1f2937;
-  --text-secondary: #4b5563;
-  --border: #e5e7eb;
-  --card-highlight: #fef3c7;
-  --brand-ink: #854d0e;
-  --nav-bg: rgba(255, 255, 255, 0.95);
+  --wall: #dcdfe2;
+  --tag: #c5c9cd;
+  --tag-hi: #e4e6e8;
+  --tag-deep: #b3b8bd;
+  --etch: #1b1f23;
+  --etch-soft: #3a4148;
+  --rule: #1b1f23;
+  --on-wall: #15181b;
+  --on-wall-soft: #3d444c;
+  --hole: #5b6269;
 }
 
 .dark {
-  --background: #0f172a;
-  --foreground: #f1f5f9;
-  --surface: #1e293b;
-  --surface-alt: #0f172a;
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --border: #334155;
-  --card-highlight: #422006;
-  --brand-ink: #ffc929;
-  --nav-bg: rgba(15, 23, 42, 0.95);
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-}
-
-* {
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+  --wall: #111315;
+  --tag: #33383e;
+  --tag-hi: #444a51;
+  --tag-deep: #2a2e33;
+  --etch: #e8eaec;
+  --etch-soft: #aab1b9;
+  --rule: #e8eaec;
+  --on-wall: #e8eaec;
+  --on-wall-soft: #9aa2ab;
+  --hole: #0a0b0c;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 80px;
+  scroll-padding-top: 88px;
 }
 
-.swiper-slide {
-  opacity: 0.5;
-  transform: scale(0.85);
-  transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-.swiper-slide-active {
-  opacity: 1;
-  transform: scale(1);
-}
-
-.swiper {
-  --swiper-theme-color: var(--text-primary);
+body {
+  background: var(--wall);
+  color: var(--on-wall);
 }
 
 ::selection {
   background: #ffc929;
-  color: #1f2937;
+  color: #15181b;
 }
 
-.dark .swiper-button-next,
-.dark .swiper-button-prev {
-  color: #ffc929;
+@layer components {
+  /* The asset tag: brushed anodized aluminium with four mounting holes. */
+  .tag {
+    position: relative;
+    color: var(--etch);
+    border-radius: 14px;
+    /* brushing: noise stretched along x dominates; sheen kept to a ~4% swing */
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='600'%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.8' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1.1 -0.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E") 0 0 / 240px 600px,
+      linear-gradient(100deg, var(--tag) 0%, var(--tag-hi) 45%, var(--tag) 100%);
+    background-blend-mode: soft-light, normal;
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.35),
+      inset 0 -1px 0 rgb(0 0 0 / 0.18),
+      0 1px 2px rgb(0 0 0 / 0.18),
+      0 14px 28px -18px rgb(0 0 0 / 0.55);
+  }
+  .tag-holes::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    pointer-events: none;
+    background:
+      var(--drill) top left / 16px 16px no-repeat,
+      var(--drill) top right / 16px 16px no-repeat,
+      var(--drill) bottom left / 16px 16px no-repeat,
+      var(--drill) bottom right / 16px 16px no-repeat;
+  }
+  /* drilled hole: dark bore, shadowed lip, lit rim; one layer per corner */
+  .tag-holes {
+    --drill: radial-gradient(circle 8px at 8px 8px, var(--hole) 0 5.5px, rgb(0 0 0 / 0.4) 5.5px 6.5px, rgb(255 255 255 / 0.45) 6.5px 7.5px, transparent 8px);
+  }
+
+  /* etched: type reads as cut into the metal, not printed on it */
+  .tag :is(h1, h2, h3) {
+    text-shadow: 0 1px 0 rgb(255 255 255 / 0.45), 0 -1px 0 rgb(0 0 0 / 0.25);
+  }
+  .dark .tag :is(h1, h2, h3) {
+    text-shadow: 0 -1px 0 rgb(0 0 0 / 0.6), 0 1px 0 rgb(255 255 255 / 0.08);
+  }
+  /* yellow inlay: anodized field set into the tag, with an edge */
+  .inlay {
+    @apply bg-signal px-3 py-1 text-graphite;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.5), inset 0 -1px 0 rgb(0 0 0 / 0.25), 0 0 0 1px rgb(0 0 0 / 0.2);
+  }
+
+  /* Etched field label above a value: the tag's spec-row vocabulary. */
+  .field-label {
+    @apply font-display text-sm font-semibold uppercase tracking-[0.18em] text-etch-soft;
+  }
+
+  .btn-signal {
+    @apply inline-flex items-center justify-center gap-3 rounded-lg bg-signal px-7 py-4 font-display text-xl font-bold uppercase tracking-[0.08em] text-graphite transition-colors duration-150 hover:bg-signal-deep active:bg-[#cc9c00] disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-etch;
+  }
+
+  .link-etch {
+    @apply underline decoration-signal decoration-2 underline-offset-4 transition-colors hover:decoration-[3px] focus-visible:rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current;
+  }
 }
 
-.dark .swiper-pagination-bullet-active {
-  background: #ffc929;
+/* Signature: one scanner pass over the hero barcode. */
+@keyframes scan {
+  0% { transform: translateX(-8px); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateX(var(--scan-w, 280px)); opacity: 0; }
+}
+.scan-line {
+  animation: scan 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.5s 1 both;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scan-line { animation: none; opacity: 0; }
 }
