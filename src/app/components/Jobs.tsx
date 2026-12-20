@@ -1,90 +1,80 @@
-'use client';
-import React from 'react';
-import {
-    ChatBubbleBottomCenterIcon,
-    LightBulbIcon,
-    ComputerDesktopIcon, GlobeAltIcon, BookOpenIcon
-  } from '@heroicons/react/24/outline';
+const services = [
+  {
+    title: 'Suporte técnico · Field Service',
+    body: 'Analistas e técnicos atuam diretamente na sua empresa para resolver problemas rapidamente. Se necessário, os profissionais ficam alocados, com suporte contínuo e personalizado.',
+    items: ['Atendimento no local', 'Profissionais alocados', 'Manutenção de computadores'],
+    lead: true,
+  },
+  {
+    title: 'Projetos de infraestrutura',
+    body: 'Serviços completos para a infraestrutura de TI do seu ambiente.',
+    items: [
+      'Firewall Fortigate e segurança de rede',
+      'Infraestrutura para projetos SAP S/4HANA',
+      'WSUS e atualização centralizada',
+      'Migração de Active Directory e domínios',
+      'Virtualização com VMware e Hyper-V',
+    ],
+  },
+  {
+    title: 'Fibra óptica',
+    body: 'Conectividade de alta performance, com velocidade e confiabilidade para a sua rede.',
+    items: ['Conectorização óptica', 'Fusão', 'Certificação'],
+  },
+  {
+    title: 'Infraestrutura de redes',
+    body: 'Peças e soluções completas para a sua rede física.',
+    items: ['Cabeamento estruturado', 'Organização de racks', 'Cabos, conectores, switches e roteadores'],
+  },
+  {
+    title: 'Governança e consultoria',
+    body: 'Controle, eficiência e conformidade nos processos de TI, alinhados às melhores práticas de mercado.',
+    items: ['Políticas e monitoramento de ativos', 'Consultoria Windows e Linux'],
+  },
+];
 
 const Jobs = () => {
-    return(
-        <div className="container mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <p className="text-brand-ink font-medium text-sm uppercase tracking-wider mb-3">O que fazemos</p>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-text-primary">
-              Nossas Soluções
-            </h2>
-            <p className="text-lg text-text-secondary leading-relaxed">
-              Oferecemos um portfólio diversificado de soluções tecnológicas, desenvolvidas para garantir a conectividade, eficiência e segurança que sua empresa precisa.
-            </p>
-          </div>
-
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-            <li className="md:col-span-2 bg-[var(--card-highlight)] p-8 lg:p-10 rounded-2xl border border-brand/20 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
-              <div className="w-14 h-14 bg-brand/20 rounded-xl flex items-center justify-center mb-5">
-                <ChatBubbleBottomCenterIcon className="h-7 w-7 text-brand-ink" />
-              </div>
-              <h3 className="font-semibold text-2xl text-text-primary">Suporte Técnico</h3>
-              <p className="mt-4 text-text-secondary text-base leading-relaxed max-w-2xl">
-                Nossa equipe de analistas e técnicos especializados oferece suporte completo com
-                <strong> Field Service</strong>.
-                Atuamos diretamente na sua empresa para resolver problemas técnicos rapidamente.
-                Se necessário, nossos profissionais podem ficar alocados, garantindo suporte contínuo e
-                personalizado para manter suas operações sempre eficientes e seguras.
-              </p>
-            </li>
-
-            <li className="md:col-span-2 bg-surface p-8 lg:p-10 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
-              <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <GlobeAltIcon className="h-6 w-6 text-brand-ink" />
-              </div>
-              <h3 className="font-semibold text-xl text-text-primary">Projetos</h3>
-              <p className="mt-3 text-text-secondary leading-relaxed">
-                Oferecemos suporte especializado e serviços completos para sua infraestrutura de TI, incluindo:<br></br>
-                • Firewall Fortigate e segurança de rede.<br></br>
-                • Suporte integral na infraestrutura para o projeto SAP S/4HANA.<br></br>
-                • WSUS e atualização centralizada de sistemas.<br></br>
-                • Migração de Active Directory e ambientes de domínio.<br></br>
-                • Virtualização com VMware e Hyper-V.
-              </p>
-            </li>
-
-            <li className="md:col-span-2 bg-surface p-8 lg:p-10 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
-              <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <LightBulbIcon className="h-6 w-6 text-brand-ink" />
-              </div>
-              <h3 className="font-semibold text-xl text-text-primary">Soluções de Fibra Óptica</h3>
-              <p className="mt-3 text-text-secondary leading-relaxed">
-                Levamos conectividade de alta performance para sua empresa.
-                Com soluções modernas e eficientes, garantimos velocidade e confiabilidade
-                para a sua infraestrutura de redes.
-              </p>
-            </li>
-
-            <li className="bg-surface p-6 lg:p-8 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
-              <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <ComputerDesktopIcon className="h-6 w-6 text-brand-ink" />
-              </div>
-              <h3 className="font-semibold text-xl text-text-primary">Infraestrutura</h3>
-              <p className="mt-3 text-text-secondary leading-relaxed">
-                Oferecemos peças e soluções completas para infraestrutura de redes,
-                como cabos, conectores, switches, roteadores e muito mais.
-              </p>
-            </li>
-
-            <li className="bg-surface p-6 lg:p-8 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
-              <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <BookOpenIcon className="h-6 w-6 text-brand-ink" />
-              </div>
-              <h3 className="font-semibold text-xl text-text-primary">Governança</h3>
-              <p className="mt-3 text-text-secondary leading-relaxed">
-                Garanta controle, eficiência e conformidade em seus processos de TI.
-                Com nossas soluções de governança, ajudamos sua empresa a estruturar políticas, monitorar ativos e otimizar a tomada de decisão, tudo alinhado às melhores práticas de mercado.
-              </p>
-            </li>
-          </ul>
+  return (
+    <section id="servicos" aria-labelledby="servicos-title" className="px-4 py-16 sm:px-8 sm:py-24">
+      <div className="mx-auto max-w-[1320px]">
+        <div className="grid gap-6 border-b-2 border-on-wall pb-8 lg:grid-cols-[1fr_1fr] lg:items-end">
+          <h2 id="servicos-title" className="font-display text-5xl font-extrabold uppercase leading-[0.9] sm:text-7xl">
+            O que a gente
+            <br />
+            mantém rodando
+          </h2>
+          <p className="max-w-xl text-lg leading-relaxed text-on-wall-soft lg:justify-self-end">
+            Do cabo ao servidor. A mesma equipe faz a parte física da rede e a parte lógica da sua infraestrutura.
+          </p>
         </div>
-    );
-}
+
+        <ul className="mt-10 grid gap-5 md:grid-cols-2">
+          {services.map((s) => (
+            <li
+              key={s.title}
+              className={`tag tag-holes flex flex-col px-7 py-9 sm:px-9 ${
+                s.lead ? 'md:col-span-2 lg:grid lg:grid-cols-[1.1fr_1fr] lg:gap-12 lg:px-14 lg:py-12' : ''
+              }`}
+            >
+              <div className="flex-1">
+                <h3 className={`font-display font-bold uppercase leading-[0.95] ${s.lead ? 'text-4xl sm:text-5xl' : 'text-3xl'}`}>
+                  {s.title}
+                </h3>
+                <p className="mt-4 text-base leading-relaxed text-etch-soft sm:text-lg">{s.body}</p>
+              </div>
+              <ul className={`mt-6 border-t-2 border-rule ${s.lead ? 'lg:mt-0 lg:self-end' : ''}`}>
+                {s.items.map((it) => (
+                  <li key={it} className="border-b border-[color-mix(in_srgb,var(--rule)_35%,transparent)] py-2.5 text-base font-medium">
+                    {it}
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+};
 
 export default Jobs;
