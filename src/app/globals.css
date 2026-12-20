@@ -2,41 +2,39 @@
 @tailwind components;
 @tailwind utilities;
 
-
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --surface: #ffffff;
+  --surface-alt: #f9fafb;
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --border: #e5e7eb;
+  --card-highlight: #fef3c7;
+  --brand-ink: #854d0e;
+  --nav-bg: rgba(255, 255, 255, 0.95);
 }
 
-.swiper {
-  --swiper-theme-color: #1f2937; /* swiper's own :root default loads later */
-}
-
-::selection {
-  background: #ffc929;
-  color: #1f2937;
-}
-
-@layer components {
-  /* Ink headline + Signal Yellow rule: yellow text fails contrast on white */
-  .section-title {
-    @apply text-3xl sm:text-5xl font-bold text-ink mb-8 text-balance;
-  }
-  .section-title::after {
-    content: "";
-    @apply block w-16 h-1 bg-signal mt-4 mx-auto;
-  }
-  .btn-primary {
-    @apply inline-block bg-signal text-ink font-semibold py-3 px-6 rounded-lg transition-colors duration-300 hover:bg-yellow-500 active:bg-yellow-600 disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink;
-  }
-  .nav-link {
-    @apply text-ink font-bold underline-offset-8 decoration-2 decoration-signal transition duration-300 hover:underline focus-visible:underline focus-visible:outline-none;
-  }
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --surface: #1e293b;
+  --surface-alt: #0f172a;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border: #334155;
+  --card-highlight: #422006;
+  --brand-ink: #ffc929;
+  --nav-bg: rgba(15, 23, 42, 0.95);
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
+}
+
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 @layer utilities {
@@ -47,16 +45,34 @@ body {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 .swiper-slide {
-  opacity: 0.5; /* Opacidade inicial para os slides inativos */
-  transform: scale(0.85); /* Reduz levemente o tamanho dos slides inativos */
-  transition: transform 0.3s ease, opacity 0.3s ease; /* Transição suave */
+  opacity: 0.5;
+  transform: scale(0.85);
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
 .swiper-slide-active {
-  opacity: 1; /* Slide ativo em destaque */
-  transform: scale(1); /* Slide ativo em tamanho original */
+  opacity: 1;
+  transform: scale(1);
 }
 
+.swiper {
+  --swiper-theme-color: var(--text-primary);
+}
+
+::selection {
+  background: #ffc929;
+  color: #1f2937;
+}
+
+.dark .swiper-button-next,
+.dark .swiper-button-prev {
+  color: #ffc929;
+}
+
+.dark .swiper-pagination-bullet-active {
+  background: #ffc929;
+}

@@ -76,6 +76,8 @@ components:
 
 # Design System: W.O Network
 
+> **Stale:** written before PR #1 (DM Sans, light/dark theme, footer, certification grid) was merged. Colour roles, the Contrast Debt Rule and the Field Technician direction still hold; typography, components and layout values below describe the pre-#1 build. Re-run `/impeccable document` to refresh.
+
 ## Overview
 
 **Creative North Star: "The Field Technician"**

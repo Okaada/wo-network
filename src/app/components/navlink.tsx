@@ -13,14 +13,14 @@ const NavLink: React.FC<NavLinkProps> = ({ href, text, external = false }) => {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="nav-link"
+      className="text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300"
     >
       {text}
     </a>
   ) : (
     <Link
       href={href}
-      className="nav-link"
+      className="text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300"
     >
       {text}
     </Link>
