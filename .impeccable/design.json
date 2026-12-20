@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "title": "Design System: W.O Network",
+  "extensions": {
+    "colorMeta": {
+      "signal-yellow": {
+        "role": "primary",
+        "displayName": "Signal Yellow",
+        "canonical": "#ffc929",
+        "tonalRamp": [
+          "#422006",
+          "#713f12",
+          "#854d0e",
+          "#a16207",
+          "#ca8a04",
+          "#ffc929",
+          "#fde047",
+          "#fef9c3"
+        ]
+      },
+      "action-yellow": {
+        "role": "primary",
+        "displayName": "Action Yellow",
+        "canonical": "#eab308",
+        "tonalRamp": [
+          "#422006",
+          "#713f12",
+          "#854d0e",
+          "#a16207",
+          "#ca8a04",
+          "#eab308",
+          "#fde047",
+          "#fef9c3"
+        ]
+      },
+      "action-yellow-deep": {
+        "role": "primary",
+        "displayName": "Action Yellow Deep",
+        "canonical": "#ca8a04",
+        "tonalRamp": [
+          "#422006",
+          "#713f12",
+          "#854d0e",
+          "#a16207",
+          "#ca8a04",
+          "#eab308",
+          "#fde047",
+          "#fef9c3"
+        ]
+      },
+      "icon-yellow-deep": {
+        "role": "primary",
+        "displayName": "Action Yellow Deep (icon)",
+        "canonical": "#ca8a04",
+        "tonalRamp": [
+          "#422006",
+          "#713f12",
+          "#854d0e",
+          "#a16207",
+          "#ca8a04",
+          "#eab308",
+          "#fde047",
+          "#fef9c3"
+        ]
+      },
+      "card-wash": {
+        "role": "primary",
+        "displayName": "Card Wash",
+        "canonical": "#fef9c3",
+        "tonalRamp": [
+          "#422006",
+          "#713f12",
+          "#854d0e",
+          "#a16207",
+          "#ca8a04",
+          "#eab308",
+          "#fde047",
+          "#fef9c3"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#111827",
+          "#1f2937",
+          "#374151",
+          "#4b5563",
+          "#6b7280",
+          "#d1d5db",
+          "#f9fafb",
+          "#ffffff"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#f9fafb",
+        "tonalRamp": [
+          "#111827",
+          "#1f2937",
+          "#374151",
+          "#4b5563",
+          "#6b7280",
+          "#d1d5db",
+          "#e5e7eb",
+          "#f9fafb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1f2937",
+        "tonalRamp": [
+          "#111827",
+          "#1f2937",
+          "#374151",
+          "#4b5563",
+          "#6b7280",
+          "#d1d5db",
+          "#e5e7eb",
+          "#f9fafb"
+        ]
+      },
+      "body-gray": {
+        "role": "neutral",
+        "displayName": "Body Gray",
+        "canonical": "#374151",
+        "tonalRamp": [
+          "#111827",
+          "#1f2937",
+          "#374151",
+          "#4b5563",
+          "#6b7280",
+          "#d1d5db",
+          "#e5e7eb",
+          "#f9fafb"
+        ]
+      },
+      "muted-gray": {
+        "role": "neutral",
+        "displayName": "Muted Gray",
+        "canonical": "#4b5563",
+        "tonalRamp": [
+          "#111827",
+          "#1f2937",
+          "#374151",
+          "#4b5563",
+          "#6b7280",
+          "#d1d5db",
+          "#e5e7eb",
+          "#f9fafb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only, Ink, key phrase on Signal Yellow highlight."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, Ink with Signal Yellow rule; 30px mobile, 48px from 640px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service card titles, Ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs, Body Gray; 18px mobile, 20px from 640px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form field labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-rest",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Large service cards and fixed header."
+      },
+      {
+        "name": "card-compact-rest",
+        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "purpose": "Small service cards."
+      },
+      {
+        "name": "card-hover",
+        "value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+        "purpose": "Hover lift on large cards."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hover-standard",
+        "value": "300ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Colour and shadow hover transitions (Tailwind transition duration-300)."
+      },
+      {
+        "name": "carousel-slide",
+        "value": "0.3s ease",
+        "purpose": "Certification carousel opacity and scale."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "2xl",
+        "value": "1536px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action (Fale Conosco).",
+      "html": "<a href=\"#contato\" class=\"ds-btn-primary\">Fale Conosco</a>",
+      "css": ".ds-btn-primary { display: inline-block; background: #ffc929; color: #1f2937; padding: 12px 24px; border-radius: 8px; font: 600 16px/1.5 Geist, sans-serif; text-decoration: none; transition: background-color 300ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-primary:hover { background: #eab308; } .ds-btn-primary:focus-visible { outline: 2px solid #1f2937; outline-offset: 2px; } .ds-btn-primary:active { background: #ca8a04; } .ds-btn-primary:disabled { opacity: .6; cursor: not-allowed; }"
+    },
+    {
+      "name": "Nav Link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header anchor link.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#trabalhos\">Soluções</a><a class=\"ds-nav-link\" href=\"#sobre\">Sobre Nós</a><a class=\"ds-nav-link\" href=\"#contato\">Contato</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 32px; padding: 16px; background: rgb(255 255 255 / 0.95); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: Geist, sans-serif; } .ds-nav-link { color: #1f2937; font-weight: 700; text-decoration: none; text-underline-offset: 8px; text-decoration-thickness: 2px; text-decoration-color: #ffc929; } .ds-nav-link:hover, .ds-nav-link:focus-visible { text-decoration-line: underline; outline: none; } .ds-nav-link:active { text-decoration-color: #ca8a04; }"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "card-service",
+      "description": "Service with outline icon, title and description.",
+      "html": "<div class=\"ds-card\"><svg class=\"ds-card-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25\"/></svg><h3 class=\"ds-card-title\">Infraestrutura</h3><p class=\"ds-card-body\">Cabos, conectores, switches, roteadores e muito mais.</p></div>",
+      "css": ".ds-card { display: flex; flex-direction: column; align-items: center; text-align: center; background: #ffffff; padding: 32px; border-radius: 12px; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: Geist, sans-serif; transition: box-shadow 300ms cubic-bezier(0.4,0,0.2,1); } .ds-card:hover { box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); } .ds-card-icon { width: 48px; height: 48px; color: #eab308; margin-bottom: 16px; } .ds-card-title { margin: 0; font-size: 20px; font-weight: 600; color: #1f2937; } .ds-card-body { margin: 12px 0 0; color: #4b5563; font-size: 16px; line-height: 1.5; }"
+    },
+    {
+      "name": "Featured Service Card",
+      "kind": "card",
+      "refersTo": "card-service-featured",
+      "description": "Lead service (Suporte Técnico) on Card Wash.",
+      "html": "<div class=\"ds-card-featured\"><svg class=\"ds-card-featured-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 0 1 1.037-.443 48.282 48.282 0 0 0 5.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z\"/></svg><h3 class=\"ds-card-featured-title\">Suporte Técnico</h3><p class=\"ds-card-featured-body\">Field Service: atuamos diretamente na sua empresa.</p></div>",
+      "css": ".ds-card-featured { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fef9c3; padding: 32px; border-radius: 12px; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: Geist, sans-serif; transition: box-shadow 300ms cubic-bezier(0.4,0,0.2,1); } .ds-card-featured:hover { box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); } .ds-card-featured-icon { width: 56px; height: 56px; color: #ca8a04; margin-bottom: 16px; } .ds-card-featured-title { margin: 0; font-size: 24px; font-weight: 600; color: #1f2937; } .ds-card-featured-body { margin: 16px 0 0; color: #374151; font-size: 18px; line-height: 1.6; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field with label above.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Nome</span><input class=\"ds-input\" type=\"text\" placeholder=\"Seu nome\"></label>",
+      "css": ".ds-field { display: block; font-family: Geist, sans-serif; } .ds-label { display: block; font-size: 14px; font-weight: 500; color: #374151; } .ds-input { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; border: 1px solid #d1d5db; border-radius: 8px; color: #374151; font-size: 16px; background: #ffffff; } .ds-input:hover { border-color: #d1d5db; } .ds-input:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffc929; border-color: #1f2937; } .ds-input::placeholder { color: #6b7280; } .ds-input:active { border-color: #9ca3af; }"
+    },
+    {
+      "name": "Section Headline",
+      "kind": "custom",
+      "description": "Ink section title with Signal Yellow rule and gray intro.",
+      "html": "<div class=\"ds-section\"><h2 class=\"ds-headline\">Nossas Soluções</h2><p class=\"ds-intro\">Portfólio de soluções para conectividade, eficiência e segurança.</p></div>",
+      "css": ".ds-section { text-align: center; padding: 48px 16px; background: #ffffff; font-family: Geist, sans-serif; } .ds-headline { margin: 0 0 32px; font-size: 48px; font-weight: 700; line-height: 1; color: #1f2937; } .ds-headline::after { content: ''; display: block; width: 64px; height: 4px; background: #ffc929; margin: 16px auto 0; } .ds-intro { max-width: 672px; margin: 0 auto; font-size: 20px; line-height: 1.625; color: #374151; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Technician",
+    "overview": "W.O Network should look like the technician who shows up on site: high-visibility yellow over clean white, plain words, and every tool named exactly. The site is a single bright page of white and near-white sections. One signal colour marks what matters: headlines and the path to contact. Nothing here should feel like a startup pitch. It should read as an established crew that knows its cabinets, cables and firewalls.\n\nThe incumbent build gets the basics right: white ground, Ink headings marked in yellow, outline icons, and service copy that names real technologies (Fortigate, VMware, Hyper-V, SAP S/4HANA, Active Directory). Earlier drift (a blue submit button, an unloaded font, bouncing decorative circles, cards that grew on hover, yellow text on white) has been removed; the Don'ts below keep it from returning.",
+    "keyCharacteristics": [
+      "White and near-white sections stacked on one anchor-navigated page.",
+      "Ink headlines marked with Signal Yellow; yellow lives in fills, rules and icons, never as text on white.",
+      "Gray body copy at generous size (18–20px) and relaxed leading.",
+      "Outline icons (Heroicons 24 outline) in yellow above service titles.",
+      "Rounded cards with soft drop shadows for services.",
+      "Certification badges shown as real artefacts, not illustrations."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "Yellow is the only accent. Any action, link or highlight uses the yellow family; no blue, green or second brand colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Contrast Debt Rule",
+        "body": "Signal Yellow (#ffc929) and Action Yellow (#eab308) on white fail WCAG AA for text on white (1.5:1 and 1.9:1); even Action Yellow Deep (#ca8a04) reaches only 2.9:1, and white text on these fills fails the same way. They fail even the 3:1 large-text minimum. Use yellow for fills, rules, icons and highlights behind Ink text; never set yellow text on white.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do set headlines in Ink and mark them with Signal Yellow (rule, highlight); use Signal Yellow fills with Ink text for every action.",
+      "Do name real technologies and services in copy; the Field Technician speaks precisely.",
+      "Do keep sections on Paper (#ffffff) or Mist (#f9fafb), with 48px vertical padding.",
+      "Do use Heroicons outline at 48px in yellow for service markers.",
+      "Do show real certification badges and the real logo (`public/images/wo.png`)."
+    ],
+    "donts": [
+      "Don't use blue (or any second accent) for buttons.",
+      "Don't add bouncing or pulsing decorative circles (`animate-bounce`/`animate-pulse` blobs).",
+      "Don't scale cards on hover (`hover:scale-105`); lift with shadow only.",
+      "Don't declare a font you do not load; Geist via `--font-geist-sans` is the only family.",
+      "Don't set text in Signal Yellow or Action Yellow on white at any size; it fails contrast, headlines included."
+    ]
+  }
+}

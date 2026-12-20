@@ -11,12 +11,12 @@ const HeroSection = () => {
 
       <div className="container relative z-10 mx-auto flex flex-col md:flex-row items-center justify-between px-6 sm:px-8 pt-28 pb-16 md:pt-32 md:pb-20">
         <section id="apresentacao" className="w-full md:w-1/2 text-left space-y-8">
-          <div className="inline-block px-4 py-1.5 bg-brand/10 text-brand text-sm font-medium rounded-full">
+          <div className="inline-block px-4 py-1.5 bg-brand/10 text-brand-ink text-sm font-medium rounded-full">
             Tecnologia &amp; Infraestrutura
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-text-primary">
             Oferecemos o suporte que você precisa para{' '}
-            <span className="text-brand">se destacar</span>
+            <span className="text-brand-ink">se destacar</span>
           </h1>
           <p className="text-lg text-text-secondary leading-relaxed max-w-xl">
             Impulsione sua empresa com soluções inovadoras de infraestrutura e suporte especializado. Garantimos máxima eficiência e segurança para o crescimento estratégico do seu negócio.
@@ -25,7 +25,7 @@ const HeroSection = () => {
             <a href="#contato" className="inline-flex items-center justify-center bg-brand text-gray-900 font-semibold py-3.5 px-8 rounded-lg hover:bg-brand-dark transition duration-300">
               Fale Conosco
             </a>
-            <a href="#trabalhos" className="inline-flex items-center justify-center border-2 border-brand text-brand font-semibold py-3.5 px-8 rounded-lg hover:bg-brand/10 transition duration-300">
+            <a href="#trabalhos" className="inline-flex items-center justify-center border-2 border-brand text-brand-ink font-semibold py-3.5 px-8 rounded-lg hover:bg-brand/10 transition duration-300">
               Nossas Soluções
             </a>
           </div>

@@ -16,6 +16,7 @@ const config: Config = {
           DEFAULT: '#ffc929',
           light: '#ffd966',
           dark: '#e6b000',
+          ink: "var(--brand-ink)",
         },
         surface: "var(--surface)",
         "surface-alt": "var(--surface-alt)",

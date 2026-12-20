@@ -10,7 +10,7 @@ const Jobs = () => {
     return(
         <div className="container mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <p className="text-brand font-medium text-sm uppercase tracking-wider mb-3">O que fazemos</p>
+            <p className="text-brand-ink font-medium text-sm uppercase tracking-wider mb-3">O que fazemos</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-text-primary">
               Nossas Soluções
             </h2>
@@ -22,7 +22,7 @@ const Jobs = () => {
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
             <li className="md:col-span-2 bg-[var(--card-highlight)] p-8 lg:p-10 rounded-2xl border border-brand/20 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
               <div className="w-14 h-14 bg-brand/20 rounded-xl flex items-center justify-center mb-5">
-                <ChatBubbleBottomCenterIcon className="h-7 w-7 text-brand" />
+                <ChatBubbleBottomCenterIcon className="h-7 w-7 text-brand-ink" />
               </div>
               <h3 className="font-semibold text-2xl text-text-primary">Suporte Técnico</h3>
               <p className="mt-4 text-text-secondary text-base leading-relaxed max-w-2xl">
@@ -36,7 +36,7 @@ const Jobs = () => {
 
             <li className="md:col-span-2 bg-surface p-8 lg:p-10 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
               <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <GlobeAltIcon className="h-6 w-6 text-brand" />
+                <GlobeAltIcon className="h-6 w-6 text-brand-ink" />
               </div>
               <h3 className="font-semibold text-xl text-text-primary">Projetos</h3>
               <p className="mt-3 text-text-secondary leading-relaxed">
@@ -51,7 +51,7 @@ const Jobs = () => {
 
             <li className="md:col-span-2 bg-surface p-8 lg:p-10 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
               <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <LightBulbIcon className="h-6 w-6 text-brand" />
+                <LightBulbIcon className="h-6 w-6 text-brand-ink" />
               </div>
               <h3 className="font-semibold text-xl text-text-primary">Soluções de Fibra Óptica</h3>
               <p className="mt-3 text-text-secondary leading-relaxed">
@@ -63,7 +63,7 @@ const Jobs = () => {
 
             <li className="bg-surface p-6 lg:p-8 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
               <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <ComputerDesktopIcon className="h-6 w-6 text-brand" />
+                <ComputerDesktopIcon className="h-6 w-6 text-brand-ink" />
               </div>
               <h3 className="font-semibold text-xl text-text-primary">Infraestrutura</h3>
               <p className="mt-3 text-text-secondary leading-relaxed">
@@ -74,7 +74,7 @@ const Jobs = () => {
 
             <li className="bg-surface p-6 lg:p-8 rounded-2xl border border-[var(--border)] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 flex flex-col items-center text-center">
               <div className="w-12 h-12 bg-brand/10 rounded-xl flex items-center justify-center mb-5">
-                <BookOpenIcon className="h-6 w-6 text-brand" />
+                <BookOpenIcon className="h-6 w-6 text-brand-ink" />
               </div>
               <h3 className="font-semibold text-xl text-text-primary">Governança</h3>
               <p className="mt-3 text-text-secondary leading-relaxed">

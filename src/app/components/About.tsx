@@ -6,7 +6,7 @@ const About = () => {
         <div className="container mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-12">
             <div className="w-full md:w-1/2 space-y-6">
-              <p className="text-brand font-medium text-sm uppercase tracking-wider">Quem somos</p>
+              <p className="text-brand-ink font-medium text-sm uppercase tracking-wider">Quem somos</p>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-text-primary">
                 Sobre Nós
               </h2>

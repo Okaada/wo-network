@@ -11,6 +11,7 @@
   --text-secondary: #4b5563;
   --border: #e5e7eb;
   --card-highlight: #fef3c7;
+  --brand-ink: #854d0e;
   --nav-bg: rgba(255, 255, 255, 0.95);
 }
 
@@ -23,6 +24,7 @@
   --text-secondary: #cbd5e1;
   --border: #334155;
   --card-highlight: #422006;
+  --brand-ink: #ffc929;
   --nav-bg: rgba(15, 23, 42, 0.95);
 }
 
@@ -55,6 +57,15 @@ html {
 .swiper-slide-active {
   opacity: 1;
   transform: scale(1);
+}
+
+.swiper {
+  --swiper-theme-color: var(--text-primary);
+}
+
+::selection {
+  background: #ffc929;
+  color: #1f2937;
 }
 
 .dark .swiper-button-next,

@@ -29,7 +29,7 @@ const Carousel = () => {
         <div className="container mx-auto">
             <div className="flex flex-col items-center text-center">
                 <div className="w-full md:w-2/3 space-y-4 mb-14">
-                    <p className="text-brand font-medium text-sm uppercase tracking-wider">Nossa equipe</p>
+                    <p className="text-brand-ink font-medium text-sm uppercase tracking-wider">Nossa equipe</p>
                     <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-text-primary">
                         Nossos Profissionais
                     </h2>

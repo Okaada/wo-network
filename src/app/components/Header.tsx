@@ -22,7 +22,7 @@ const Header = () => {
         </div>
         <div className="flex items-center space-x-2 md:hidden">
           <ThemeToggle />
-          <button onClick={() => setIsOpen(!isOpen)} className="text-brand focus:outline-none">
+          <button onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={isOpen} className="text-brand-ink rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand">
             {isOpen ? <XMarkIcon className="h-8 w-8" /> : <Bars4Icon className="h-8 w-8" />}
           </button>
         </div>
@@ -38,12 +38,12 @@ const Header = () => {
       </div>
       {isOpen && (
         <div className="md:hidden bg-surface border-t border-[var(--border)]">
-          <a href="#apresentacao" onClick={handleNavClick} className="block px-4 py-2 text-brand font-bold hover:text-brand-dark transition duration-300">Home</a>
-          <a href="#trabalhos" onClick={handleNavClick} className="block px-4 py-2 text-brand font-bold hover:text-brand-dark transition duration-300">Soluções</a>
-          <a href="#sobre" onClick={handleNavClick} className="block px-4 py-2 text-brand font-bold hover:text-brand-dark transition duration-300">Sobre Nós</a>
-          <a href="https://wonetwork.vagas.solides.com.br" onClick={handleNavClick} className="block px-4 py-2 text-brand font-bold hover:text-brand-dark transition duration-300">Trabalhe Conosco</a>
-          <a href="#profissionais" onClick={handleNavClick} className="block px-4 py-2 text-brand font-bold hover:text-brand-dark transition duration-300">Profissionais</a>
-          <a href="#contato" onClick={handleNavClick} className="block px-4 py-2 text-brand font-bold hover:text-brand-dark transition duration-300">Contato</a>
+          <a href="#apresentacao" onClick={handleNavClick} className="block px-4 py-2 text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300">Home</a>
+          <a href="#trabalhos" onClick={handleNavClick} className="block px-4 py-2 text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300">Soluções</a>
+          <a href="#sobre" onClick={handleNavClick} className="block px-4 py-2 text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300">Sobre Nós</a>
+          <a href="https://wonetwork.vagas.solides.com.br" onClick={handleNavClick} className="block px-4 py-2 text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300">Trabalhe Conosco</a>
+          <a href="#profissionais" onClick={handleNavClick} className="block px-4 py-2 text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300">Profissionais</a>
+          <a href="#contato" onClick={handleNavClick} className="block px-4 py-2 text-brand-ink font-bold hover:underline underline-offset-8 decoration-2 decoration-brand transition duration-300">Contato</a>
         </div>
       )}
     </nav>
