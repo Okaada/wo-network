@@ -5,7 +5,7 @@ const About = () => {
         <section id="sobre" className="py-12 px-4 sm:px-8 bg-gray-50">
         <div className="container mx-auto flex flex-col md:flex-row items-center justify-between">
           <div className="w-full md:w-1/2 space-y-6">
-            <h2 className="text-3xl sm:text-5xl font-bold mb-6" style={{ color: '#ffc929' }}>
+            <h2 className="section-title [&::after]:ml-0">
               Sobre Nós
             </h2>
             <p className="text-lg sm:text-xl text-gray-700 leading-relaxed">

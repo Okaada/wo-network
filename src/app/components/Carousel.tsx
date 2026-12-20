@@ -12,7 +12,7 @@ const Carousel = () => {
         <section>
             <div className="container mx-auto flex flex-col items-center text-center z-10 relative">
                 <div className="w-full md:w-2/3 space-y-6">
-                    <h2 className="text-3xl sm:text-5xl font-bold mb-6" style={{ color: '#ffc929' }}>
+                    <h2 className="section-title">
                         Nossos Profissionais
                     </h2>
                     <p className="text-lg sm:text-xl text-gray-700 leading-relaxed">

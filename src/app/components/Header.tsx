@@ -20,7 +20,7 @@ const Header = () => {
           <img src="/images/wo.png" alt="Logo W.O Network" className="h-auto w-auto" />
         </div>
         <div className="md:hidden">
-          <button onClick={() => setIsOpen(!isOpen)} className="text-yellow-500 focus:outline-none">
+          <button onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={isOpen} className="text-ink rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-signal">
             {isOpen ? <XMarkIcon className="h-8 w-8" /> : <Bars4Icon className="h-8 w-8" />}
           </button>
         </div>
@@ -35,12 +35,12 @@ const Header = () => {
       </div>
       {isOpen && (
         <div className="md:hidden bg-white">
-          <a href="#apresentacao" onClick={handleNavClick} className="block px-4 py-2 text-yellow-500 font-bold hover:text-yellow-600 transition duration-300">Home</a>
-          <a href="#trabalhos" onClick={handleNavClick} className="block px-4 py-2 text-yellow-500 font-bold hover:text-yellow-600 transition duration-300">Soluções</a>
-          <a href="#sobre" onClick={handleNavClick} className="block px-4 py-2 text-yellow-500 font-bold hover:text-yellow-600 transition duration-300">Sobre Nós</a>
-          <a href="https://wonetwork.vagas.solides.com.br" onClick={handleNavClick} className="block px-4 py-2 text-yellow-500 font-bold hover:text-yellow-600 transition duration-300">Trabalhe Conosco</a>
-          <a href="#profissionais" onClick={handleNavClick} className="block px-4 py-2 text-yellow-500 font-bold hover:text-yellow-600 transition duration-300">Profissionais</a>
-          <a href="#contato" onClick={handleNavClick} className="block px-4 py-2 text-yellow-500 font-bold hover:text-yellow-600 transition duration-300">Contato</a>
+          <a href="#apresentacao" onClick={handleNavClick} className="nav-link block px-4 py-2">Home</a>
+          <a href="#trabalhos" onClick={handleNavClick} className="nav-link block px-4 py-2">Soluções</a>
+          <a href="#sobre" onClick={handleNavClick} className="nav-link block px-4 py-2">Sobre Nós</a>
+          <a href="https://wonetwork.vagas.solides.com.br" onClick={handleNavClick} className="nav-link block px-4 py-2">Trabalhe Conosco</a>
+          <a href="#profissionais" onClick={handleNavClick} className="nav-link block px-4 py-2">Profissionais</a>
+          <a href="#contato" onClick={handleNavClick} className="nav-link block px-4 py-2">Contato</a>
         </div>
       )}
     </nav>

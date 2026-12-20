@@ -8,10 +8,29 @@
   --foreground: #171717;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.swiper {
+  --swiper-theme-color: #1f2937; /* swiper's own :root default loads later */
+}
+
+::selection {
+  background: #ffc929;
+  color: #1f2937;
+}
+
+@layer components {
+  /* Ink headline + Signal Yellow rule: yellow text fails contrast on white */
+  .section-title {
+    @apply text-3xl sm:text-5xl font-bold text-ink mb-8 text-balance;
+  }
+  .section-title::after {
+    content: "";
+    @apply block w-16 h-1 bg-signal mt-4 mx-auto;
+  }
+  .btn-primary {
+    @apply inline-block bg-signal text-ink font-semibold py-3 px-6 rounded-lg transition-colors duration-300 hover:bg-yellow-500 active:bg-yellow-600 disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink;
+  }
+  .nav-link {
+    @apply text-ink font-bold underline-offset-8 decoration-2 decoration-signal transition duration-300 hover:underline focus-visible:underline focus-visible:outline-none;
   }
 }
 

@@ -11,9 +11,11 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        signal: "#ffc929",
+        ink: "#1f2937",
       },
       fontFamily: {
-        sans: ["Inter", "sans-serif"], // Defina "Inter" como padrão
+        sans: ["var(--font-geist-sans)", "sans-serif"],
       },
     },
   },
